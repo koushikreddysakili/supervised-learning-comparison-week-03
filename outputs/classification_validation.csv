@@ -1,0 +1,4 @@
+Model,Validation Accuracy
+Logistic Regression,1.0
+KNN,0.9722222222222222
+SVM,0.9722222222222222
